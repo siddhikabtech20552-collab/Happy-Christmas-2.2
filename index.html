@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Christmas 🎄</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS File (Change to style_2.css if your CSS file is named style_2.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Snowfall -->
+    <div class="snow-container" id="snowContainer"></div>
+
+    <!-- Christmas Winter Wonderland Background -->
+    <div class="winter-scene">
+
+        <!-- Snowy Mountains -->
+        <div class="mountains">
+            <div class="mountain mountain-one"></div>
+            <div class="mountain mountain-two"></div>
+            <div class="mountain mountain-three"></div>
+        </div>
+
+        <!-- Christmas Trees -->
+        <div class="tree tree-one">🎄</div>
+        <div class="tree tree-two">🎄</div>
+        <div class="tree tree-three">🎄</div>
+        <div class="tree tree-four">🎄</div>
+
+        <!-- Cute Decorations -->
+        <div class="decoration kitty">🐱</div>
+        <div class="decoration puppy">🐶</div>
+
+        <!-- Hot Chocolate -->
+        <div class="hot-chocolate">
+            ☕
+            <span>🤎</span>
+        </div>
+
+        <!-- Christmas Decorations -->
+        <div class="decoration star-one">✨</div>
+        <div class="decoration star-two">⭐</div>
+        <div class="decoration star-three">❄️</div>
+
+    </div>
+
+    <!-- Main Website -->
+    <main class="home-container">
+
+        <div class="christmas-decor">🎄 ❄️ 🎅 ❄️ 🎄</div>
+
+        <h1>Happy Christmas!</h1>
+
+        <p class="subtitle">
+            A little Christmas magic is waiting for you...
+        </p>
+
+        <div class="gift-message">
+            <span>🎀</span>
+            <p>Someone has prepared a special surprise for you!</p>
+            <span>💗</span>
+        </div>
+
+        <!-- Christmas Gift -->
+        <div class="gift-wrapper">
+
+            <div class="gift-box">
+
+                <div class="gift-lid">
+                    <div class="gift-bow">🎀</div>
+                </div>
+
+                <div class="gift-body">
+                    <div class="gift-ribbon-vertical"></div>
+                    <div class="gift-ribbon-horizontal"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="open-gift-btn" id="openGiftBtn">
+            Your Christmas Gift 🎁
+        </button>
+
+        <p class="bottom-message">
+            Made with love, snowflakes and a little Christmas magic ✨
+        </p>
+
+        <button id="createGiftBtn" class="main-button">
+            Create Your Own Christmas Gift 🎁
+        </button>
+
+        <!-- Christmas Surprise Popup -->
+        <div class="surprise-popup" id="surprisePopup">
+
+            <div class="popup-content">
+
+                <div class="popup-decoration">🎄✨🎀</div>
+
+                <h2>Yayyy! 💗</h2>
+
+                <p>
+                    Your Christmas surprise is waiting!
+                    <br>
+                    Are you ready to unwrap some happiness?
+                </p>
+
+                <div class="popup-kitty">🐱 🐶</div>
+
+                <button id="continueGiftBtn">
+                    Let's Unwrap! 🎁
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+             GIFT CUSTOMIZATION SECTION
+        ================================= -->
+        <section class="customization-section" id="customizationSection">
+
+            <h2>Customize Your Christmas Gifts 🎄</h2>
+
+            <p>Write your own special messages and add pictures for each gift!</p>
+
+            <div class="customization-card">
+                <label for="customMessage1">Gift 1 Message 💗</label>
+                <textarea id="customMessage1" placeholder="Write your first message..."></textarea>
+                <label for="image1">Gift 1 Picture (Optional) 📸</label>
+                <input type="file" id="image1" accept="image/*">
+                <img id="preview1" class="uploaded-image" alt="Gift 1 picture preview">
+
+                <label for="customMessage2">Gift 2 Message 💙</label>
+                <textarea id="customMessage2" placeholder="Write your second message..."></textarea>
+                <label for="image2">Gift 2 Picture (Optional) 📸</label>
+                <input type="file" id="image2" accept="image/*">
+                <img id="preview2" class="uploaded-image" alt="Gift 2 picture preview">
+
+                <label for="customMessage3">Gift 3 Message 💜</label>
+                <textarea id="customMessage3" placeholder="Write your third message..."></textarea>
+                <label for="image3">Gift 3 Picture (Optional) 📸</label>
+                <input type="file" id="image3" accept="image/*">
+                <img id="preview3" class="uploaded-image" alt="Gift 3 picture preview">
+
+                <label for="customMessage4">Gift 4 Message 🎀</label>
+                <textarea id="customMessage4" placeholder="Write your fourth message..."></textarea>
+                <label for="image4">Gift 4 Picture (Optional) 📸</label>
+                <input type="file" id="image4" accept="image/*">
+                <img id="preview4" class="uploaded-image" alt="Gift 4 picture preview">
+
+                <label for="customMessage5">Gift 5 Message 🎁</label>
+                <textarea id="customMessage5" placeholder="Write your fifth message..."></textarea>
+                <label for="image5">Gift 5 Picture (Optional) 📸</label>
+                <input type="file" id="image5" accept="image/*">
+                <img id="preview5" class="uploaded-image" alt="Gift 5 picture preview">
+
+                <label for="customMessage6">Gift 6 Message 🎄</label>
+                <textarea id="customMessage6" placeholder="Write your final surprise message..."></textarea>
+                <label for="image6">Gift 6 Picture (Optional) 📸</label>
+                <input type="file" id="image6" accept="image/*">
+                <img id="preview6" class="uploaded-image" alt="Gift 6 picture preview">
+
+                <!-- Personal Details -->
+                <label for="recipientName">Who is receiving this gift? 🎁</label>
+                <input
+                    type="text"
+                    id="recipientName"
+                    placeholder="Enter recipient's name"
+                >
+
+                <label for="senderName">Who is sending this gift? 💗</label>
+                <input
+                    type="text"
+                    id="senderName"
+                    placeholder="Enter your name"
+                >
+
+                <!-- Gift Expiry Selection -->
+                <div class="expiry-container">
+
+                    <label for="giftExpiry">
+                        ⏳ How long should this gift be available?
+                    </label>
+
+                    <select id="giftExpiry">
+                        <option value="1">1 Day</option>
+                        <option value="7">7 Days</option>
+                        <option value="15">15 Days</option>
+                        <option value="30" selected>30 Days</option>
+                        <option value="90">3 Months</option>
+                        <option value="180">6 Months</option>
+                        <option value="365">1 Year</option>
+                        <option value="never">Never Expire</option>
+                    </select>
+
+                </div>
+
+                <!-- Live Gift Preview -->
+                <div class="live-preview">
+                    <h3>Your Gift Preview ✨</h3>
+                    <p>See how your messages will look!</p>
+
+                    <div class="preview-card">
+                        <h4>🎁 Gift 1</h4>
+                        <p id="previewMessage1">Your first message will appear here...</p>
+                    </div>
+
+                    <div class="preview-card">
+                        <h4>🎁 Gift 2</h4>
+                        <p id="previewMessage2">Your second message will appear here...</p>
+                    </div>
+
+                    <div class="preview-card">
+                        <h4>🎁 Gift 3</h4>
+                        <p id="previewMessage3">Your third message will appear here...</p>
+                    </div>
+
+                    <div class="preview-card">
+                        <h4>🎁 Gift 4</h4>
+                        <p id="previewMessage4">Your fourth message will appear here...</p>
+                    </div>
+
+                    <div class="preview-card">
+                        <h4>🎁 Gift 5</h4>
+                        <p id="previewMessage5">Your fifth message will appear here...</p>
+                    </div>
+
+                    <div class="preview-card">
+                        <h4>🎁 Gift 6</h4>
+                        <p id="previewMessage6">Your final surprise will appear here...</p>
+                    </div>
+                </div>
+
+                <button id="saveMessagesBtn" class="main-button">
+                    Save Draft Locally 💖
+                </button>
+
+                <button id="newGiftBtn" class="main-button">
+                    Start a New Gift 🎁
+                </button>
+
+                <!-- Shareable Gift Link Result Box -->
+                <div id="shareResultBox" style="display: none; margin-top: 20px; padding: 15px; background: #fff0f8; border-radius: 15px;">
+                    <p style="font-weight: bold; color: #bd78ad;">🎄 Your Gift Link is Ready!</p>
+                    <input type="text" id="generatedGiftLinkInput" readonly style="width: 100%; margin: 10px 0; padding: 10px; border-radius: 10px; border: 1px solid #e9cce9;">
+                    <div class="gift-sharing-buttons">
+                        <button type="button" id="creatorWhatsAppBtn" class="share-whatsapp-btn">Send on WhatsApp 💚</button>
+                        <button type="button" id="creatorCopyBtn" class="copy-gift-link-btn">Copy Link 🔗</button>
+                    </div>
+                </div>
+
+                <!-- Online Managed Gifts -->
+                <div class="managed-gifts-section">
+
+                    <h2>🎁 My Online Gifts</h2>
+
+                    <div id="managedGiftList">
+                        <p>Your online gifts will appear here.</p>
+                    </div>
+
+                </div>
+
+                <!-- Saved Gift Library -->
+                <div class="gift-library">
+
+                    <h2>My Christmas Gift Library 🎄</h2>
+
+                    <p>Your saved Christmas surprises!</p>
+
+                    <div id="savedGiftList">
+                        <p>No saved gifts yet. Create your first gift! 💗</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             INDIVIDUAL GIFT BOXES EXPERIENCE
+        ================================= -->
+        <section class="gift-experience" id="giftExperience">
+
+            <h2>Your Little Christmas Surprises 💗</h2>
+
+            <p class="experience-subtitle">
+                Six little presents, six beautiful surprises!
+            </p>
+
+            <div class="gift-progress" id="giftProgress">
+                Gift 1 of 6 🎁
+            </div>
+
+            <div class="personal-greeting">
+                <h2 id="recipientGreeting">Merry Christmas! 🎄</h2>
+                <p id="senderGreeting">A special gift for you 💗</p>
+            </div>
+
+            <!-- Gift 1 -->
+            <div class="gift-step active" data-gift="1">
+
+                <div class="individual-gift" id="gift1">
+
+                    <div class="present-lid">
+                        <span class="present-bow">🎀</span>
+                    </div>
+
+                    <div class="cute-stickers">
+                        <span class="kitty-sticker">🐱</span>
+                        <span class="puppy-sticker">🐶</span>
+                        <span class="heart-sticker">💗</span>
+                    </div>
+
+                    <div class="present-body">
+                        <span class="present-ribbon"></span>
+                    </div>
+
+                </div>
+
+                <h3>Surprise Number 1</h3>
+
+                <div class="hidden-message" id="message1">
+                    <p>
+                        A little surprise just for you!
+                        You deserve all the happiness in the world. ❤️
+                    </p>
+                    <div class="sticker">🐱</div>
+                </div>
+
+                <button class="open-box-btn" data-number="1">
+                    Open This Gift 🎁
+                </button>
+
+            </div>
+
+            <!-- Gift 2 -->
+            <div class="gift-step" data-gift="2">
+
+                <div class="individual-gift" id="gift2">
+
+                    <div class="present-lid">
+                        <span class="present-bow">🎀</span>
+                    </div>
+
+                    <div class="cute-stickers">
+                        <span class="kitty-sticker">🐱</span>
+                        <span class="puppy-sticker">🐶</span>
+                        <span class="heart-sticker">💗</span>
+                    </div>
+
+                    <div class="present-body">
+                        <span class="present-ribbon"></span>
+                    </div>
+
+                </div>
+
+                <h3>Surprise Number 2</h3>
+
+                <div class="hidden-message" id="message2">
+                    <p>
+                        You make the world a little brighter.
+                        Never forget how special you are! 💗
+                    </p>
+                    <div class="sticker">🐶</div>
+                </div>
+
+                <button class="open-box-btn" data-number="2">
+                    Open This Gift 🎁
+                </button>
+
+            </div>
+
+            <!-- Gift 3 -->
+            <div class="gift-step" data-gift="3">
+
+                <div class="individual-gift" id="gift3">
+
+                    <div class="present-lid">
+                        <span class="present-bow">🎀</span>
+                    </div>
+
+                    <div class="cute-stickers">
+                        <span class="kitty-sticker">🐱</span>
+                        <span class="puppy-sticker">🐶</span>
+                        <span class="heart-sticker">💗</span>
+                    </div>
+
+                    <div class="present-body">
+                        <span class="present-ribbon"></span>
+                    </div>
+
+                </div>
+
+                <h3>Surprise Number 3</h3>
+
+                <div class="hidden-message" id="message3">
+                    <p>
+                        Sending you lots of love, happiness
+                        and warm Christmas hugs! ✨
+                    </p>
+                    <div class="sticker">🐱</div>
+                </div>
+
+                <button class="open-box-btn" data-number="3">
+                    Open This Gift 🎁
+                </button>
+
+            </div>
+
+            <!-- Gift 4 -->
+            <div class="gift-step" data-gift="4">
+
+                <div class="individual-gift" id="gift4">
+
+                    <div class="present-lid">
+                        <span class="present-bow">🎀</span>
+                    </div>
+
+                    <div class="cute-stickers">
+                        <span class="kitty-sticker">🐱</span>
+                        <span class="puppy-sticker">🐶</span>
+                        <span class="heart-sticker">💗</span>
+                    </div>
+
+                    <div class="present-body">
+                        <span class="present-ribbon"></span>
+                    </div>
+
+                </div>
+
+                <h3>Surprise Number 4</h3>
+
+                <div class="hidden-message" id="message4">
+                    <p>
+                        I hope your life is always filled
+                        with beautiful moments and endless smiles! 🥹
+                    </p>
+                    <div class="sticker">🐶</div>
+                </div>
+
+                <button class="open-box-btn" data-number="4">
+                    Open This Gift 🎁
+                </button>
+
+            </div>
+
+            <!-- Gift 5 -->
+            <div class="gift-step" data-gift="5">
+
+                <div class="individual-gift" id="gift5">
+
+                    <div class="present-lid">
+                        <span class="present-bow">🎀</span>
+                    </div>
+
+                    <div class="cute-stickers">
+                        <span class="kitty-sticker">🐱</span>
+                        <span class="puppy-sticker">🐶</span>
+                        <span class="heart-sticker">💗</span>
+                    </div>
+
+                    <div class="present-body">
+                        <span class="present-ribbon"></span>
+                    </div>
+
+                </div>
+
+                <h3>Surprise Number 5</h3>
+
+                <div class="hidden-message" id="message5">
+                    <p>
+                        May your Christmas be filled with
+                        magic, laughter and beautiful memories! 🎄
+                    </p>
+                    <div class="sticker">🐱</div>
+                </div>
+
+                <button class="open-box-btn" data-number="5">
+                    Open This Gift 🎁
+                </button>
+
+            </div>
+
+            <!-- Gift 6 - Final Prank -->
+            <div class="gift-step final-surprise" data-gift="6">
+
+                <div class="individual-gift" id="gift6">
+
+                    <div class="present-lid">
+                        <span class="present-bow">🎀</span>
+                    </div>
+
+                    <div class="cute-stickers">
+                        <span class="kitty-sticker">🐱</span>
+                        <span class="puppy-sticker">🐶</span>
+                        <span class="heart-sticker">💗</span>
+                    </div>
+
+                    <div class="present-body">
+                        <span class="present-ribbon"></span>
+                    </div>
+
+                </div>
+
+                <h3>The Final Surprise 😂</h3>
+
+                <div class="hidden-message" id="message6">
+                    <p>
+                        CONGRATULATIONS! 😂
+
+                        Your Christmas gift is...
+
+                        MY PRESENCE!
+
+                        You're welcome! 🎅
+                    </p>
+                    <div class="sticker">🐶 😂</div>
+                </div>
+
+                <button class="open-box-btn" data-number="6">
+                    Open Your Final Gift 🎁
+                </button>
+
+            </div>
+
+            <div class="completion-message" id="completionMessage">
+                <h2>You've Opened All Your Gifts! 🎄</h2>
+                <p>Hope your Christmas was filled with smiles! 💗</p>
+                <div>🐱 🎀 🐶</div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shared Gift Viewer -->
+    <section id="sharedGiftViewer" class="shared-gift-viewer">
+
+        <h1>🎄 A Special Christmas Gift 🎄</h1>
+
+        <div id="sharedGiftContent">
+            <p>Opening your surprise... 💗</p>
+        </div>
+
+        <div class="gift-sharing-buttons">
+
+            <button id="shareWhatsAppBtn" class="share-whatsapp-btn">
+                Share on WhatsApp 💚
+            </button>
+
+            <button id="copyGiftLinkBtn" class="copy-gift-link-btn">
+                Copy Gift Link 🔗
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Supabase Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Our JavaScript (Change to script_2.js if your JS file is named script_2.js) -->
+    <script src="script.js"></script>
+
+</body>
+</html>

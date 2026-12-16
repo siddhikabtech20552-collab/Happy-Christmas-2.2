@@ -1,0 +1,1516 @@
+/* =================================
+   HAPPY CHRISTMAS WEBSITE
+   STEP 3 - MAIN STYLING
+================================= */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website Background */
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background: linear-gradient(
+        180deg,
+        #dcd6ff 0%,
+        #e8e5ff 30%,
+        #d9edff 65%,
+        #fff0f7 100%
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Main Container */
+.home-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* Christmas Decorations */
+.christmas-decor {
+    font-size: 35px;
+    margin-bottom: 15px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Main Heading */
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(38px, 6vw, 65px);
+    color: #d77cae;
+
+    text-shadow: 3px 3px 0px #ffffff,
+                 5px 5px 15px #d7b5ed;
+
+    margin-bottom: 12px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 16px;
+    color: #77709d;
+    margin-bottom: 25px;
+}
+
+/* Welcome Message */
+.gift-message {
+    background: rgba(255, 255, 255, 0.65);
+    border: 2px solid white;
+    border-radius: 30px;
+
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #a66e9d;
+    font-size: 14px;
+
+    box-shadow: 0 8px 25px rgba(190, 155, 220, 0.2);
+    margin-bottom: 45px;
+}
+
+/* Gift Wrapper */
+.gift-wrapper {
+    margin: 20px 0 50px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Gift Box */
+.gift-box {
+    width: 190px;
+    height: 175px;
+    position: relative;
+}
+
+/* Gift Body */
+.gift-body {
+    width: 190px;
+    height: 130px;
+
+    background: linear-gradient(
+        135deg,
+        #ffb8d9,
+        #e88ab9
+    );
+
+    position: absolute;
+    bottom: 0;
+
+    border-radius: 8px 8px 14px 14px;
+
+    box-shadow: 0 15px 25px rgba(180, 105, 160, 0.3);
+}
+
+/* Vertical Ribbon */
+.gift-ribbon-vertical {
+    width: 35px;
+    height: 100%;
+    background: #fff0fa;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Horizontal Ribbon */
+.gift-ribbon-horizontal {
+    width: 100%;
+    height: 25px;
+    background: #fff0fa;
+
+    position: absolute;
+    top: 45%;
+}
+
+/* Gift Lid */
+.gift-lid {
+    width: 210px;
+    height: 45px;
+
+    background: linear-gradient(
+        135deg,
+        #ff9fca,
+        #e77caf
+    );
+
+    position: absolute;
+    top: 0;
+    left: -10px;
+
+    border-radius: 10px;
+    z-index: 2;
+
+    box-shadow: 0 7px 12px rgba(180, 105, 160, 0.25);
+}
+
+/* Gift Bow */
+.gift-bow {
+    font-size: 55px;
+    position: absolute;
+    top: -48px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Open Gift Button */
+.open-gift-btn {
+    border: none;
+    outline: none;
+
+    padding: 16px 35px;
+
+    border-radius: 40px;
+
+    background: linear-gradient(
+        135deg,
+        #ff9fc9,
+        #c8a5ff
+    );
+
+    color: white;
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(190, 135, 210, 0.35);
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.open-gift-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+
+    box-shadow: 0 12px 25px rgba(190, 135, 210, 0.5);
+}
+
+/* Bottom Message */
+.bottom-message {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #9684b3;
+}
+
+/* Snowflakes */
+.snowflake {
+    position: fixed;
+    top: -20px;
+
+    color: white;
+    font-size: 18px;
+
+    pointer-events: none;
+
+    animation: snowfall linear infinite;
+}
+
+/* Snowfall Animation */
+@keyframes snowfall {
+
+    0% {
+        transform: translateY(-10vh) translateX(0);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) translateX(40px);
+        opacity: 0.6;
+    }
+
+}
+
+/* Floating Animation */
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    .gift-box {
+        transform: scale(0.85);
+    }
+
+    .gift-message {
+        font-size: 12px;
+        padding: 12px 15px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+}
+/* =====================================
+   STEP 5 - CHRISTMAS WINTER WONDERLAND
+===================================== */
+
+/* Winter Scene */
+.winter-scene {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Snowy Mountains */
+.mountains {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 220px;
+}
+
+.mountain {
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-left: 180px solid transparent;
+    border-right: 180px solid transparent;
+    border-bottom: 220px solid #ffffff;
+    filter: drop-shadow(0 -8px 10px #c5dafa);
+}
+
+.mountain-one {
+    left: -80px;
+}
+
+.mountain-two {
+    left: 35%;
+    transform: scale(1.3);
+    border-bottom-color: #f5f0ff;
+}
+
+.mountain-three {
+    right: -80px;
+    transform: scale(1.1);
+    border-bottom-color: #ffffff;
+}
+
+/* Christmas Trees */
+.tree {
+    position: absolute;
+    bottom: 90px;
+    font-size: 65px;
+    animation: treeFloat 4s ease-in-out infinite;
+}
+
+.tree-one {
+    left: 4%;
+}
+
+.tree-two {
+    left: 19%;
+    font-size: 85px;
+    animation-delay: 1s;
+}
+
+.tree-three {
+    right: 15%;
+    font-size: 85px;
+    animation-delay: 2s;
+}
+
+.tree-four {
+    right: 3%;
+}
+
+/* Cute Decorations */
+.decoration {
+    position: absolute;
+    animation: float 3s ease-in-out infinite;
+}
+
+.kitty {
+    left: 7%;
+    bottom: 35%;
+    font-size: 55px;
+}
+
+.puppy {
+    right: 7%;
+    bottom: 35%;
+    font-size: 55px;
+}
+
+/* Hot Chocolate */
+.hot-chocolate {
+    position: absolute;
+    bottom: 35px;
+    right: 8%;
+    font-size: 55px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hot-chocolate span {
+    font-size: 20px;
+    position: absolute;
+    top: -5px;
+    right: -12px;
+}
+
+/* Twinkling Decorations */
+.star-one {
+    top: 15%;
+    left: 12%;
+    font-size: 30px;
+}
+
+.star-two {
+    top: 25%;
+    right: 18%;
+    font-size: 35px;
+}
+
+.star-three {
+    top: 40%;
+    left: 20%;
+    font-size: 25px;
+}
+
+/* Tree Floating Animation */
+@keyframes treeFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+/* Mobile Adjustments */
+@media (max-width: 600px) {
+
+    .mountains {
+        height: 130px;
+    }
+
+    .mountain {
+        border-left-width: 110px;
+        border-right-width: 110px;
+        border-bottom-width: 130px;
+    }
+
+    .tree {
+        font-size: 40px;
+        bottom: 60px;
+    }
+
+    .kitty,
+    .puppy {
+        font-size: 35px;
+        bottom: 25%;
+    }
+
+    .hot-chocolate {
+        font-size: 35px;
+        bottom: 15px;
+    }
+
+}
+/* =====================================
+   STEP 6 - INTERACTIVE CHRISTMAS GIFT
+===================================== */
+
+/* Gift Animation */
+.gift-lid {
+    transform-origin: left center;
+    transition: transform 0.9s ease;
+}
+
+/* Gift Opening */
+.gift-box.gift-open .gift-lid {
+    transform: translate(-15px, -100px) rotate(-25deg);
+}
+
+/* Gift Body Glow */
+.gift-box.gift-open .gift-body {
+    box-shadow:
+        0 0 25px #ffb6dc,
+        0 0 50px #e7c8ff;
+}
+
+/* Gift Box Animation */
+.gift-box {
+    transition: transform 0.5s ease;
+}
+
+.gift-box.gift-open {
+    transform: scale(1.08);
+}
+
+/* Surprise Popup Background */
+.surprise-popup {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(95, 75, 130, 0.45);
+    backdrop-filter: blur(8px);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+    padding: 20px;
+}
+
+/* Show Popup */
+.surprise-popup.show {
+    display: flex;
+}
+
+/* Popup Content */
+.popup-content {
+    width: 100%;
+    max-width: 420px;
+
+    background: linear-gradient(
+        145deg,
+        #fff5fb,
+        #f0eaff,
+        #e8f6ff
+    );
+
+    border: 4px solid white;
+    border-radius: 30px;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 50px rgba(130, 100, 180, 0.3);
+
+    animation: popupAppear 0.6s ease;
+}
+
+/* Popup Heading */
+.popup-content h2 {
+    font-family: 'Pacifico', cursive;
+    color: #dc83b5;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+/* Popup Message */
+.popup-content p {
+    color: #81749e;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Popup Decorations */
+.popup-decoration {
+    font-size: 35px;
+}
+
+.popup-kitty {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+/* Continue Button */
+#continueGiftBtn {
+    background: linear-gradient(
+        135deg,
+        #ff9fc9,
+        #c4a4ff
+    );
+
+    color: white;
+    border: none;
+
+    border-radius: 30px;
+    padding: 14px 28px;
+
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+#continueGiftBtn:hover {
+    transform: scale(1.08);
+}
+
+/* Popup Animation */
+@keyframes popupAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+/* =================================
+   STEP 7 - GIFT EXPERIENCE
+================================= */
+
+.gift-experience {
+    display: none;
+    width: 100%;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 3;
+}
+
+.gift-experience h2 {
+    font-family: 'Pacifico', cursive;
+    color: #d77cae;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.experience-subtitle {
+    color: #81749e;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.message-card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 3px solid white;
+    border-radius: 25px;
+
+    padding: 25px;
+    margin: 25px auto;
+
+    max-width: 450px;
+
+    box-shadow: 0 10px 30px rgba(190, 155, 220, 0.2);
+
+    transition: transform 0.3s ease;
+}
+
+.message-card:hover {
+    transform: translateY(-5px);
+}
+
+.mini-gift {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.message-card h3 {
+    color: #d77cae;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.message-text {
+    color: #81749e;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.sticker {
+    font-size: 40px;
+    margin-top: 15px;
+}
+
+.final-surprise {
+    background: linear-gradient(
+        135deg,
+        #fff0f7,
+        #eee9ff,
+        #e4f5ff
+    );
+}
+/* =====================================
+   STEP 8 - GIFT EXPERIENCE ANIMATION
+===================================== */
+
+.gift-experience {
+    animation: experienceAppear 1s ease;
+}
+
+@keyframes experienceAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Smooth scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+/* =====================================
+   STEP 9 - INDIVIDUAL GIFT OPENING
+===================================== */
+
+/* Gift Progress */
+.gift-progress {
+    display: inline-block;
+    background: white;
+    color: #d77cae;
+
+    padding: 10px 25px;
+    border-radius: 30px;
+
+    margin: 15px 0 25px;
+
+    font-weight: 600;
+}
+
+/* Individual Gift Container */
+.gift-step {
+    display: none;
+
+    max-width: 430px;
+    margin: 20px auto;
+
+    padding: 30px 20px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    border: 3px solid white;
+    border-radius: 30px;
+
+    box-shadow: 0 10px 35px rgba(190, 155, 220, 0.2);
+
+    text-align: center;
+}
+
+/* Show Current Gift */
+.gift-step.active {
+    display: block;
+    animation: experienceAppear 0.7s ease;
+}
+
+/* Individual Gift */
+.individual-gift {
+    font-size: 100px;
+    margin: 20px 0;
+
+    cursor: pointer;
+
+    display: inline-block;
+
+    transition: transform 0.5s ease;
+}
+
+/* Gift Hover */
+.individual-gift:hover {
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* Open Gift Animation */
+.individual-gift.opened {
+    animation: giftReveal 0.8s ease;
+}
+
+@keyframes giftReveal {
+
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.3) rotate(-10deg);
+    }
+
+    70% {
+        transform: scale(0.9) rotate(10deg);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+/* Gift Heading */
+.gift-step h3 {
+    color: #d77cae;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+/* Hidden Message */
+.hidden-message {
+    display: none;
+
+    background: linear-gradient(
+        135deg,
+        #fff0f7,
+        #eee9ff,
+        #e4f5ff
+    );
+
+    padding: 25px;
+    border-radius: 20px;
+
+    color: #81749e;
+    line-height: 1.9;
+
+    margin: 20px 0;
+}
+
+/* Reveal Message */
+.hidden-message.show-message {
+    display: block;
+    animation: experienceAppear 0.8s ease;
+}
+
+/* Gift Buttons */
+.open-box-btn {
+    border: none;
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #ff9fc9,
+        #c4a4ff
+    );
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.open-box-btn:hover {
+    transform: scale(1.07);
+}
+
+/* Completion Message */
+.completion-message {
+    display: none;
+
+    background: white;
+    padding: 30px;
+
+    border-radius: 25px;
+    border: 3px solid #fff;
+
+    color: #d77cae;
+    text-align: center;
+
+    animation: experienceAppear 1s ease;
+}
+
+.completion-message h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 25px;
+}
+
+.completion-message p {
+    margin: 15px 0;
+    color: #81749e;
+}
+
+.completion-message div {
+    font-size: 40px;
+}
+/* =====================================
+   STEP 10 - REAL CHRISTMAS GIFT BOXES
+===================================== */
+
+/* Main Present Container */
+
+.individual-gift {
+    width: 150px;
+    height: 145px;
+    position: relative;
+    margin: 30px auto 45px;
+    cursor: pointer;
+    transform: none;
+}
+
+/* Gift Body */
+
+.present-body {
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+
+    width: 130px;
+    height: 95px;
+
+    background: linear-gradient(
+        135deg,
+        #ffb8d9,
+        #ed8bbd
+    );
+
+    border-radius: 8px 8px 12px 12px;
+
+    box-shadow: 0 10px 20px rgba(190, 120, 170, 0.25);
+}
+
+/* Vertical Ribbon */
+
+.present-ribbon {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 25px;
+    height: 100%;
+
+    background: #fff1fa;
+}
+
+/* Gift Lid */
+
+.present-lid {
+    position: absolute;
+    top: 25px;
+    left: 0;
+
+    width: 150px;
+    height: 35px;
+
+    background: linear-gradient(
+        135deg,
+        #ff8fc1,
+        #e878ad
+    );
+
+    border-radius: 8px;
+
+    z-index: 2;
+
+    transition: transform 0.8s ease;
+
+    box-shadow: 0 5px 12px rgba(180, 105, 160, 0.2);
+}
+
+/* Bow */
+
+.present-bow {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 40px;
+}
+
+/* Opening Animation */
+
+.individual-gift.opened .present-lid {
+    transform: translate(-25px, -65px) rotate(-30deg);
+}
+
+/* Gift Body Glow */
+
+.individual-gift.opened .present-body {
+    box-shadow:
+        0 0 20px #ffb6dc,
+        0 0 40px #e7c8ff;
+}
+
+/* Hover Effect */
+
+.individual-gift:hover .present-body {
+    filter: brightness(1.06);
+}
+
+/* Different Gift Colours */
+
+/* Gift 1 - Pink */
+#gift1 .present-body {
+    background: linear-gradient(135deg, #ffb8d9, #ed8bbd);
+}
+
+#gift1 .present-lid {
+    background: linear-gradient(135deg, #ff9fc9, #e77caf);
+}
+
+/* Gift 2 - Lavender */
+#gift2 .present-body {
+    background: linear-gradient(135deg, #d8c5ff, #bba1f4);
+}
+
+#gift2 .present-lid {
+    background: linear-gradient(135deg, #c8a5ff, #a98ae8);
+}
+
+/* Gift 3 - Baby Blue */
+#gift3 .present-body {
+    background: linear-gradient(135deg, #b9e5ff, #8fcaf0);
+}
+
+#gift3 .present-lid {
+    background: linear-gradient(135deg, #9ed9ff, #75bce9);
+}
+
+/* Gift 4 - Pastel Purple */
+#gift4 .present-body {
+    background: linear-gradient(135deg, #e5c5ff, #c9a0ed);
+}
+
+#gift4 .present-lid {
+    background: linear-gradient(135deg, #d6b0ff, #b98be8);
+}
+
+/* Gift 5 - Rose Pink */
+#gift5 .present-body {
+    background: linear-gradient(135deg, #ffc6d8, #f49db8);
+}
+
+#gift5 .present-lid {
+    background: linear-gradient(135deg, #ffa9c8, #ec85a9);
+}
+
+/* Gift 6 - Snow White */
+#gift6 .present-body {
+    background: linear-gradient(135deg, #ffffff, #dceaff);
+}
+
+#gift6 .present-lid {
+    background: linear-gradient(135deg, #e8e2ff, #c5dfff);
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+
+    .individual-gift {
+        transform: scale(0.9);
+        margin-bottom: 35px;
+    }
+
+}
+/* Cute Kitty and Puppy Stickers */
+
+.cute-stickers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 15px auto 25px;
+}
+
+.cute-stickers span {
+    display: inline-block;
+    font-size: 38px;
+    animation: stickerFloat 3s ease-in-out infinite;
+}
+
+.kitty-sticker {
+    animation-delay: 0s;
+}
+
+.puppy-sticker {
+    animation-delay: 0.5s;
+}
+
+.heart-sticker {
+    animation-delay: 1s;
+    font-size: 25px !important;
+}
+
+@keyframes stickerFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+/* Gift Image Upload */
+
+.image-upload-area {
+    margin: 20px auto;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 15px;
+    max-width: 350px;
+}
+
+.image-upload-area label {
+    display: block;
+    font-weight: bold;
+    color: #9b6ca5;
+    margin-bottom: 12px;
+}
+
+.image-upload-area input {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.uploaded-image {
+    display: none;
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    margin: 15px auto 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+/* Gift Customization Section */
+
+.customization-section {
+    display: none;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(150, 120, 180, 0.15);
+}
+
+.customization-section h2 {
+    color: #bd78ad;
+    font-family: 'Pacifico', cursive;
+    font-size: 30px;
+}
+
+.customization-section p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.customization-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.customization-card label {
+    text-align: left;
+    color: #9873a9;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.customization-card textarea {
+    width: 100%;
+    min-height: 90px;
+    padding: 14px;
+    border: 2px solid #e9cce9;
+    border-radius: 12px;
+    resize: vertical;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.customization-card textarea:focus {
+    border-color: #c58bd0;
+}
+
+#saveMessagesBtn {
+    margin-top: 20px;
+}
+/* Create Your Own Gift Button */
+
+#createGiftBtn {
+    display: block;
+    margin: 25px auto;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #f5b8d5, #c9b8f5);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(190, 140, 190, 0.25);
+    transition: 0.3s;
+}
+
+#createGiftBtn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(190, 140, 190, 0.4);
+}
+/* Live Gift Preview */
+
+.live-preview {
+    margin-top: 35px;
+    padding: 20px;
+    background: #fff8fc;
+    border-radius: 20px;
+}
+
+.live-preview h3 {
+    color: #bd78ad;
+    font-family: 'Pacifico', cursive;
+    font-size: 25px;
+}
+
+.live-preview > p {
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.preview-card {
+    background: white;
+    border: 2px solid #f1d8ee;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.preview-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(180, 130, 180, 0.15);
+}
+
+.preview-card h4 {
+    color: #b77db5;
+    margin-bottom: 8px;
+}
+
+.preview-card p {
+    color: #666;
+    overflow-wrap: anywhere;
+}
+/* Personal Details */
+
+.customization-card input[type="text"] {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #e9cce9;
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.customization-card input[type="text"]:focus {
+    border-color: #c58bd0;
+}
+
+/* Personal Greeting */
+
+.personal-greeting {
+    text-align: center;
+    margin: 20px auto 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #fff0f8, #f0edff);
+    border-radius: 20px;
+}
+
+.personal-greeting h2 {
+    color: #bd78ad;
+    font-family: 'Pacifico', cursive;
+    font-size: 28px;
+}
+
+.personal-greeting p {
+    color: #888;
+    font-size: 16px;
+}
+/* Start New Gift Button */
+
+#newGiftBtn {
+    display: block;
+    margin: 15px auto;
+    padding: 13px 25px;
+    background: linear-gradient(135deg, #a9c9f5, #c5a9e8);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#newGiftBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(150, 130, 200, 0.3);
+}
+/* Christmas Gift Library */
+
+.gift-library {
+    margin-top: 40px;
+    padding: 25px;
+    background: linear-gradient(135deg, #fff3fa, #f1efff);
+    border-radius: 20px;
+}
+
+.gift-library h2 {
+    font-family: 'Pacifico', cursive;
+    color: #bd78ad;
+    font-size: 26px;
+}
+
+.gift-library > p {
+    color: #888;
+    margin: 10px 0 20px;
+}
+
+.saved-gift-card {
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 15px;
+    border: 2px solid #efd8ef;
+    text-align: left;
+}
+
+.saved-gift-card h3 {
+    color: #bd78ad;
+    margin-bottom: 8px;
+}
+
+.saved-gift-card p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.saved-gift-card button {
+    padding: 9px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: #c59bdc;
+}
+
+.saved-gift-card .delete-saved-gift {
+    background: #e89bad;
+}
+/* Shared Gift Viewer */
+
+.shared-gift-viewer {
+    display: none;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff0f8, #f0efff);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(150, 120, 180, 0.15);
+}
+
+.shared-gift-viewer h1 {
+    color: #bd78ad;
+    font-family: 'Pacifico', cursive;
+    font-size: 30px;
+}
+
+.shared-gift-card {
+    background: white;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 20px;
+    border: 2px solid #efd8ef;
+}
+
+.shared-gift-card h2 {
+    color: #bd78ad;
+    font-family: 'Pacifico', cursive;
+}
+
+.shared-gift-card p {
+    color: #777;
+    margin: 15px 0;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.shared-gift-image {
+    max-width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    border-radius: 15px;
+    margin: 15px auto;
+    display: block;
+}
+
+.shared-gift-button {
+    padding: 12px 25px;
+    margin: 15px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #f5b8d5, #c9b8f5);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Gift Expiry Selector */
+
+.expiry-container {
+    margin: 25px auto;
+    padding: 20px;
+    max-width: 450px;
+    background: linear-gradient(135deg, #fff0f8, #f0efff);
+    border-radius: 18px;
+    text-align: center;
+}
+
+.expiry-container label {
+    display: block;
+    margin-bottom: 12px;
+    color: #bd78ad;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.expiry-container select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e8c9e8;
+    border-radius: 12px;
+    background: white;
+    color: #777;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+}
+
+.expiry-container select:focus {
+    border-color: #bd78ad;
+}
+/* Managed Online Gifts */
+
+.managed-gifts-section {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 22px;
+    background: linear-gradient(135deg, #fff0f8, #f0efff);
+    border-radius: 20px;
+}
+
+.managed-gifts-section h2 {
+    color: #bd78ad;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.managed-gift-card {
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 15px;
+    border: 1px solid #efd8ef;
+}
+
+.managed-gift-card p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.delete-gift-btn {
+    padding: 10px 20px;
+    background: #e88ca8;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.delete-gift-btn:hover {
+    background: #d76f91;
+}
+/* Gift Sharing Buttons */
+
+.gift-sharing-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px auto;
+}
+
+.share-whatsapp-btn,
+.copy-gift-link-btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.share-whatsapp-btn {
+    background: #25D366;
+}
+
+.copy-gift-link-btn {
+    background: linear-gradient(135deg, #e9a8cc, #b9a8ed);
+}
+
+.share-whatsapp-btn:hover,
+.copy-gift-link-btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
